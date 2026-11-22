@@ -1066,10 +1066,10 @@
   {
     "name": "Aniyomi: Anime-Base",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.animebase",
-    "apk": "aniyomi-de.animebase-v14.46.apk",
+    "apk": "aniyomi-de.animebase-v14.48.apk",
     "lang": "de",
-    "code": 46,
-    "version": "14.46",
+    "code": 48,
+    "version": "14.48",
     "nsfw": 1,
     "sources": [
       {
@@ -1210,10 +1210,10 @@
   {
     "name": "Aniyomi: Moflix-Stream",
     "pkg": "eu.kanade.tachiyomi.animeextension.de.moflixstream",
-    "apk": "aniyomi-de.moflixstream-v14.29.apk",
+    "apk": "aniyomi-de.moflixstream-v14.31.apk",
     "lang": "de",
-    "code": 29,
-    "version": "14.29",
+    "code": 31,
+    "version": "14.31",
     "nsfw": 0,
     "sources": [
       {
@@ -1516,10 +1516,10 @@
   {
     "name": "Aniyomi: BLZone",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.blzone",
-    "apk": "aniyomi-en.blzone-v14.8.apk",
+    "apk": "aniyomi-en.blzone-v14.10.apk",
     "lang": "en",
-    "code": 8,
-    "version": "14.8",
+    "code": 10,
+    "version": "14.10",
     "nsfw": 1,
     "sources": [
       {
@@ -2200,10 +2200,10 @@
   {
     "name": "Aniyomi: AnimeFenix",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.animefenix",
-    "apk": "aniyomi-es.animefenix-v14.76.apk",
+    "apk": "aniyomi-es.animefenix-v14.78.apk",
     "lang": "es",
-    "code": 76,
-    "version": "14.76",
+    "code": 78,
+    "version": "14.78",
     "nsfw": 0,
     "sources": [
       {
@@ -2308,10 +2308,10 @@
   {
     "name": "Aniyomi: Animenix",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.animenix",
-    "apk": "aniyomi-es.animenix-v14.28.apk",
+    "apk": "aniyomi-es.animenix-v14.30.apk",
     "lang": "es",
-    "code": 28,
-    "version": "14.28",
+    "code": 30,
+    "version": "14.30",
     "nsfw": 0,
     "sources": [
       {
@@ -2344,10 +2344,10 @@
   {
     "name": "Aniyomi: AsiaLiveAction",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.asialiveaction",
-    "apk": "aniyomi-es.asialiveaction-v14.51.apk",
+    "apk": "aniyomi-es.asialiveaction-v14.53.apk",
     "lang": "es",
-    "code": 51,
-    "version": "14.51",
+    "code": 53,
+    "version": "14.53",
     "nsfw": 0,
     "sources": [
       {
@@ -2398,10 +2398,10 @@
   {
     "name": "Aniyomi: Cine24h",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.cine24h",
-    "apk": "aniyomi-es.cine24h-v14.25.apk",
+    "apk": "aniyomi-es.cine24h-v14.27.apk",
     "lang": "es",
-    "code": 25,
-    "version": "14.25",
+    "code": 27,
+    "version": "14.27",
     "nsfw": 0,
     "sources": [
       {
@@ -2452,10 +2452,10 @@
   {
     "name": "Aniyomi: DeTodoPeliculas",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.detodopeliculas",
-    "apk": "aniyomi-es.detodopeliculas-v14.22.apk",
+    "apk": "aniyomi-es.detodopeliculas-v14.24.apk",
     "lang": "es",
-    "code": 22,
-    "version": "14.22",
+    "code": 24,
+    "version": "14.24",
     "nsfw": 0,
     "sources": [
       {
@@ -2542,10 +2542,10 @@
   {
     "name": "Aniyomi: Gnula",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.gnula",
-    "apk": "aniyomi-es.gnula-v14.49.apk",
+    "apk": "aniyomi-es.gnula-v14.51.apk",
     "lang": "es",
-    "code": 49,
-    "version": "14.49",
+    "code": 51,
+    "version": "14.51",
     "nsfw": 0,
     "sources": [
       {
@@ -2722,10 +2722,10 @@
   {
     "name": "Aniyomi: Latanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.latanime",
-    "apk": "aniyomi-es.latanime-v14.41.apk",
+    "apk": "aniyomi-es.latanime-v14.43.apk",
     "lang": "es",
-    "code": 41,
-    "version": "14.41",
+    "code": 43,
+    "version": "14.43",
     "nsfw": 0,
     "sources": [
       {
@@ -2866,10 +2866,10 @@
   {
     "name": "Aniyomi: PelisForte",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisforte",
-    "apk": "aniyomi-es.pelisforte-v14.51.apk",
+    "apk": "aniyomi-es.pelisforte-v14.53.apk",
     "lang": "es",
-    "code": 51,
-    "version": "14.51",
+    "code": 53,
+    "version": "14.53",
     "nsfw": 0,
     "sources": [
       {
@@ -2884,10 +2884,10 @@
   {
     "name": "Aniyomi: PelisPlusHD",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplushd",
-    "apk": "aniyomi-es.pelisplushd-v14.93.apk",
+    "apk": "aniyomi-es.pelisplushd-v14.95.apk",
     "lang": "es",
-    "code": 93,
-    "version": "14.93",
+    "code": 95,
+    "version": "14.95",
     "nsfw": 0,
     "sources": [
       {
@@ -2902,10 +2902,10 @@
   {
     "name": "Aniyomi: PelisPlusPh",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplusph",
-    "apk": "aniyomi-es.pelisplusph-v14.92.apk",
+    "apk": "aniyomi-es.pelisplusph-v14.94.apk",
     "lang": "es",
-    "code": 92,
-    "version": "14.92",
+    "code": 94,
+    "version": "14.94",
     "nsfw": 0,
     "sources": [
       {
@@ -2920,10 +2920,10 @@
   {
     "name": "Aniyomi: PelisPlusTo",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.pelisplusto",
-    "apk": "aniyomi-es.pelisplusto-v14.92.apk",
+    "apk": "aniyomi-es.pelisplusto-v14.94.apk",
     "lang": "es",
-    "code": 92,
-    "version": "14.92",
+    "code": 94,
+    "version": "14.94",
     "nsfw": 0,
     "sources": [
       {
@@ -2956,10 +2956,10 @@
   {
     "name": "Aniyomi: SeriesKao",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.serieskao",
-    "apk": "aniyomi-es.serieskao-v14.23.apk",
+    "apk": "aniyomi-es.serieskao-v14.25.apk",
     "lang": "es",
-    "code": 23,
-    "version": "14.23",
+    "code": 25,
+    "version": "14.25",
     "nsfw": 0,
     "sources": [
       {
@@ -2974,10 +2974,10 @@
   {
     "name": "Aniyomi: SoloLatino",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.sololatino",
-    "apk": "aniyomi-es.sololatino-v14.30.apk",
+    "apk": "aniyomi-es.sololatino-v14.32.apk",
     "lang": "es",
-    "code": 30,
-    "version": "14.30",
+    "code": 32,
+    "version": "14.32",
     "nsfw": 0,
     "sources": [
       {
@@ -2992,10 +2992,10 @@
   {
     "name": "Aniyomi: TioanimeH",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.tioanimeh",
-    "apk": "aniyomi-es.tioanimeh-v14.37.apk",
+    "apk": "aniyomi-es.tioanimeh-v14.39.apk",
     "lang": "es",
-    "code": 37,
-    "version": "14.37",
+    "code": 39,
+    "version": "14.39",
     "nsfw": 0,
     "sources": [
       {
@@ -3035,10 +3035,10 @@
   {
     "name": "Aniyomi: VerAni.me",
     "pkg": "eu.kanade.tachiyomi.animeextension.es.veranime",
-    "apk": "aniyomi-es.veranime-v14.4.apk",
+    "apk": "aniyomi-es.veranime-v14.6.apk",
     "lang": "es",
-    "code": 4,
-    "version": "14.4",
+    "code": 6,
+    "version": "14.6",
     "nsfw": 0,
     "sources": [
       {
@@ -3323,10 +3323,10 @@
   {
     "name": "Aniyomi: Kuramanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.id.kuramanime",
-    "apk": "aniyomi-id.kuramanime-v14.23.apk",
+    "apk": "aniyomi-id.kuramanime-v14.25.apk",
     "lang": "id",
-    "code": 23,
-    "version": "14.23",
+    "code": 25,
+    "version": "14.25",
     "nsfw": 0,
     "sources": [
       {
@@ -3467,10 +3467,10 @@
   {
     "name": "Aniyomi: ANIMEWORLD.tv",
     "pkg": "eu.kanade.tachiyomi.animeextension.it.animeworld",
-    "apk": "aniyomi-it.animeworld-v14.60.apk",
+    "apk": "aniyomi-it.animeworld-v14.62.apk",
     "lang": "it",
-    "code": 60,
-    "version": "14.60",
+    "code": 62,
+    "version": "14.62",
     "nsfw": 0,
     "sources": [
       {
